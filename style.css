@@ -28,7 +28,7 @@ body {
     transition: background-color 0.3s, box-shadow 0.3s;
 }
 
-/* added by javascript when user scrolls */
+
 #navbar.dark {
     background-color: #0d0d1a;
     box-shadow: 0 2px 20px rgba(99, 102, 241, 0.2);
@@ -60,7 +60,7 @@ body {
 
 /* hover effect on nav links */
 #nav-list a:hover {
-    background-color: #a78bfa;
+    background-color: #805de9;
     color: white;
 }
 
